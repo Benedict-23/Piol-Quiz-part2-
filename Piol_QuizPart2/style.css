@@ -1,0 +1,33 @@
+ol {
+  margin-left: -40px;
+  margin-top: 1px;
+  list-style-position: inside;
+}
+ 
+* {
+    text-align: center;
+}
+ 
+h1 {
+    font-size: 48px;
+}
+ 
+h2 {
+    font-size: 28px;
+}
+ 
+.class-selector {
+    color: black;
+}
+ 
+#id-selector {
+    color: green;
+}
+ 
+[data-type="attribute"] {
+    color: blue;
+}
+ 
+.element {
+    color: red;
+}
